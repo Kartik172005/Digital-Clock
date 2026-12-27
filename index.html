@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">◷</span>
+                <span>TIME<span class="blue">ZONE</span></span>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">
+                ☀ Light Mode
+            </button>
+        </header>
+
+        <main class="clock-card">
+
+            <div class="live-status">
+                <span class="live-dot"></span>
+                LIVE LOCAL TIME
+            </div>
+
+            <h1>Digital Clock</h1>
+            <p class="subtitle">Your time, beautifully displayed.</p>
+
+            <div class="clock" id="clock">
+                <span id="hours">00</span>
+                <span class="colon">:</span>
+                <span id="minutes">00</span>
+                <span class="colon">:</span>
+                <span id="seconds">00</span>
+            </div>
+
+            <div class="ampm" id="ampm">AM</div>
+
+            <div class="divider"></div>
+
+            <div class="date-section">
+                <div class="date-icon">📅</div>
+                <div>
+                    <div id="day" class="day">Monday</div>
+                    <div id="date" class="date">01 January 2026</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <span>TIME FORMAT</span>
+
+                <div class="format-buttons">
+                    <button id="format12" class="format-btn active">
+                        12 Hour
+                    </button>
+
+                    <button id="format24" class="format-btn">
+                        24 Hour
+                    </button>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Designed with HTML, CSS & JavaScript</p>
+            <p>© 2026 TimeZone Dashboard</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
